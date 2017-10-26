@@ -94,12 +94,12 @@ Lists bans
 
 Arguments: None.
 
-## gimme (giveme, gm)
+## giverole (give, gr)
 Grants a member a role that has been configured as a SelfRole.
 
 Arguments: `Role`
 
-## revokeme (rm)
+## takerole (take, tr)
 Revokes a member's role that has been configures as a SelfRole.
 
 Arguments: `Role`
