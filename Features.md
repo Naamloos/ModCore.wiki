@@ -54,7 +54,7 @@ With ModCore you can log various things. This includes:
 ModCore can (try to) predict what command you wanted to execute when you make a typo.
 
 ### Custom prefix
-ModCore supports custom prefixes. ¯\_(ツ)_/¯
+ModCore supports custom prefixes. ¯\\_(ツ)_/¯
 
 ### ModNotes
 You can use ModCore to attach moderator notes to members. These can be accessed by other moderators as well.
