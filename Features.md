@@ -85,3 +85,12 @@ ModCore can purge messages based on on a couple of things:
 ModCore can calculate a member's toxicity. This is done using the private Perspective API by Google.
 
 More information on this API can be found here: [Click!](https://www.perspectiveapi.com/) We're still experimenting with this.
+
+### Future additions
+We're always happy to add new features to ModCore to make your experiences even better. If you have any requests, first check whether a request has been made yet, then open an issue if your feature hasn't been requested before.
+
+https://github.com/NaamloosDT/ModCore/issues
+
+A couple of cool features we're planning to implement can be found here:
+
+https://github.com/NaamloosDT/ModCore/issues/69
