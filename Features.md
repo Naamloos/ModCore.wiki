@@ -65,6 +65,9 @@ With ModCore you can set reminders. Need to remind yourself to do something? Thi
 ### Tags
 With ModCore you can create tags. These tags have a name, which will return text linked to that name. You can also transfer existing tags to other members, copy them to other channels or show information about the tag and it's creator. Tags are linked to channels but can be accessed from other channels as well.
 
+### Request Nickname Change
+For picky server owners, you can force all your members to go through an approval process for changing their nicknames. Seize the names of production!
+
 ### Info
 ModCore can collect information about various subjects. This includes:
 - Information on users
