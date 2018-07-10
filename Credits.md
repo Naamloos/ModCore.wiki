@@ -9,7 +9,7 @@ ModCore uses a bunch of free open source libraries and assets. Credits to their 
 
 [Roslyn](https://github.com/dotnet/roslyn) by Microsoft
 
-[DotNet Core](https://dot.net/) by Microsoft
+[.NET Core](https://dot.net/) by Microsoft
 
 [Humanizer](https://github.com/Humanizr/Humanizer) by Mehdi Khalili and Oren Novotny
 
