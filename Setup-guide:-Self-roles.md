@@ -1,0 +1,1 @@
+With ModCore you can specify a list of roles users can grant themselves. You can add a new selfrole with `config selfrole add [role]`. You can remove them with `config selfrole remove [role]`
