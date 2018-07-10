@@ -1,0 +1,1 @@
+**Questions are welcome at my [Discord server](https://discord.gg/hMRWUTa) in #ModCore**
