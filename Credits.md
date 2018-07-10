@@ -3,9 +3,7 @@ ModCore uses a bunch of free open source libraries and assets. Credits to their 
 ## Libraries
 [DSharpPlus](https://github.com/DSharpPlus/DSharpPlus) by Naamloos, afroraydude, DrCreo, Death, TiaqoY0, Axiom, Emzi0767 and contributors
 
-Npgsql.EntityFrameworkCore.PostgreSQL by Shay Rojansky
-
-Npgsql.EntityFrameworkCore.PostgreSQL.Design by Shay Rojansky
+[Npgsql.EntityFrameworkCore.PostgreSQL](https://github.com/npgsql/Npgsql.EntityFrameworkCore.PostgreSQL) by Shay Rojansky
 
 [ASP.NET](https://asp.net/) by Microsoft
 
