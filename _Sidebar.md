@@ -2,3 +2,4 @@
 - [Features](https://github.com/NaamloosDT/ModCore/wiki/Features)
 - [Setup Guide](https://github.com/NaamloosDT/ModCore/wiki/Setup-guide)
 - [FAQ](https://github.com/NaamloosDT/ModCore/wiki/Frequently-Asked-Questions)
+- [Credits](https://github.com/NaamloosDT/ModCore/wiki/Credits)
