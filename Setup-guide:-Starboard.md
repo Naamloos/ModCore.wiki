@@ -5,3 +5,7 @@ You'll need to create a channel dedicated to starboard messages. We recommend NO
 Modcore's starboard supports custom emojis! ModCore uses the `:star:` emoji as a default, but you can set it to any emoji you like using `config starboard setemoji [emoji]`.
 
 You wouldn't want to push NSFW content to a SFW channel, right? To (dis)allow NSFW in starboard, use `config starboard allownsfw enable/disable`.
+
+This is what starboards look like:
+
+![](https://saiko.is-a-good-waifu.com/224f68.png)
