@@ -1,0 +1,3 @@
+- [Welcome](https://github.com/NaamloosDT/ModCore/wiki)
+- [Features](https://github.com/NaamloosDT/ModCore/wiki/Features)
+- [Setup Guide](https://github.com/NaamloosDT/ModCore/wiki/Setup-guide)
