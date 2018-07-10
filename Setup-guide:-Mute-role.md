@@ -1,0 +1,1 @@
+ModCore supports muting members. This role can be set up automatically, but you can also configure a custom role. The command to do so is `config muterole [roleid]`. Not specifying a roleid will reset the value to be empty.
