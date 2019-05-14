@@ -13,9 +13,6 @@ ModCore uses a bunch of free open source libraries and assets. Credits to their 
 
 [Humanizer](https://github.com/Humanizr/Humanizer) by Mehdi Khalili and Oren Novotny
 
-## Icon
-ModCore's icon was not custom made. ModCore's icon is a free to use icon licensed under the [Creative Commons (Attribution 3.0 Unported)](http://creativecommons.org/licenses/by/3.0/) license. This icon was made by [Pixelbuddha on Iconfinder](https://www.iconfinder.com/PixelBuddha). Find it [here](https://www.iconfinder.com/icons/416405/service_setting_tool_tools_work_wrench_icon).
-
 ## Contributors
 
 [uwx](https://github.com/uwx)
