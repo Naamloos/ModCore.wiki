@@ -1,5 +1,6 @@
 - [Welcome](https://github.com/NaamloosDT/ModCore/wiki)
 - [Features](https://github.com/NaamloosDT/ModCore/wiki/Features)
 - [Setup Guide](https://github.com/NaamloosDT/ModCore/wiki/Setup-guide)
+- [Webhook / IFTTT guide](https://github.com/Naamloos/ModCore/wiki/Webhook---IFTTT-Guide)
 - [FAQ](https://github.com/NaamloosDT/ModCore/wiki/Frequently-Asked-Questions)
 - [Credits](https://github.com/NaamloosDT/ModCore/wiki/Credits)
